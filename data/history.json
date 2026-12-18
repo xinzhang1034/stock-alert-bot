@@ -1,210 +1,5 @@
 [
   {
-    "date": "2026-10-09",
-    "stocks": [
-      {
-        "stock_name": "华北制药",
-        "stock_code": "600812",
-        "reason": "补充：来自涨停/龙虎榜池，未经 LLM 筛选，仅供参考",
-        "buy_price_range": null,
-        "take_profit_pct": null,
-        "stop_loss_pct": null,
-        "expected_days": null,
-        "risk_level": "高",
-        "risk_note": "由系统补充，未经 LLM 分析，需人工核验",
-        "is_supplement": true,
-        "technical_snapshot": {},
-        "extra_warnings": [
-          "技术数据缺失，无法进行交叉验证"
-        ],
-        "effective_risk_level": "高",
-        "position_suggestion": "单只不超过总仓位 5%，或观望不参与",
-        "kline_7d_base64": "",
-        "next_day_close": null
-      },
-      {
-        "stock_name": "紫竹高科",
-        "stock_code": "002058",
-        "reason": "补充：来自涨停/龙虎榜池，未经 LLM 筛选，仅供参考",
-        "buy_price_range": null,
-        "take_profit_pct": null,
-        "stop_loss_pct": null,
-        "expected_days": null,
-        "risk_level": "高",
-        "risk_note": "由系统补充，未经 LLM 分析，需人工核验",
-        "is_supplement": true,
-        "technical_snapshot": {},
-        "extra_warnings": [
-          "技术数据缺失，无法进行交叉验证"
-        ],
-        "effective_risk_level": "高",
-        "position_suggestion": "单只不超过总仓位 5%，或观望不参与",
-        "kline_7d_base64": "",
-        "next_day_close": null
-      },
-      {
-        "stock_name": "九阳股份",
-        "stock_code": "002242",
-        "reason": "补充：来自涨停/龙虎榜池，未经 LLM 筛选，仅供参考",
-        "buy_price_range": null,
-        "take_profit_pct": null,
-        "stop_loss_pct": null,
-        "expected_days": null,
-        "risk_level": "高",
-        "risk_note": "由系统补充，未经 LLM 分析，需人工核验",
-        "is_supplement": true,
-        "technical_snapshot": {},
-        "extra_warnings": [
-          "技术数据缺失，无法进行交叉验证"
-        ],
-        "effective_risk_level": "高",
-        "position_suggestion": "单只不超过总仓位 5%，或观望不参与",
-        "kline_7d_base64": "",
-        "next_day_close": null
-      },
-      {
-        "stock_name": "新华传媒",
-        "stock_code": "600825",
-        "reason": "补充：来自涨停/龙虎榜池，未经 LLM 筛选，仅供参考",
-        "buy_price_range": null,
-        "take_profit_pct": null,
-        "stop_loss_pct": null,
-        "expected_days": null,
-        "risk_level": "高",
-        "risk_note": "由系统补充，未经 LLM 分析，需人工核验",
-        "is_supplement": true,
-        "technical_snapshot": {},
-        "extra_warnings": [
-          "技术数据缺失，无法进行交叉验证"
-        ],
-        "effective_risk_level": "高",
-        "position_suggestion": "单只不超过总仓位 5%，或观望不参与",
-        "kline_7d_base64": "",
-        "next_day_close": null
-      },
-      {
-        "stock_name": "园林股份",
-        "stock_code": "605303",
-        "reason": "补充：来自涨停/龙虎榜池，未经 LLM 筛选，仅供参考",
-        "buy_price_range": null,
-        "take_profit_pct": null,
-        "stop_loss_pct": null,
-        "expected_days": null,
-        "risk_level": "高",
-        "risk_note": "由系统补充，未经 LLM 分析，需人工核验",
-        "is_supplement": true,
-        "technical_snapshot": {},
-        "extra_warnings": [
-          "技术数据缺失，无法进行交叉验证"
-        ],
-        "effective_risk_level": "高",
-        "position_suggestion": "单只不超过总仓位 5%，或观望不参与",
-        "kline_7d_base64": "",
-        "next_day_close": null
-      },
-      {
-        "stock_name": "乔治白",
-        "stock_code": "002687",
-        "reason": "补充：来自涨停/龙虎榜池，未经 LLM 筛选，仅供参考",
-        "buy_price_range": null,
-        "take_profit_pct": null,
-        "stop_loss_pct": null,
-        "expected_days": null,
-        "risk_level": "高",
-        "risk_note": "由系统补充，未经 LLM 分析，需人工核验",
-        "is_supplement": true,
-        "technical_snapshot": {},
-        "extra_warnings": [
-          "技术数据缺失，无法进行交叉验证"
-        ],
-        "effective_risk_level": "高",
-        "position_suggestion": "单只不超过总仓位 5%，或观望不参与",
-        "kline_7d_base64": "",
-        "next_day_close": null
-      },
-      {
-        "stock_name": "陆家嘴",
-        "stock_code": "600663",
-        "reason": "补充：来自涨停/龙虎榜池，未经 LLM 筛选，仅供参考",
-        "buy_price_range": null,
-        "take_profit_pct": null,
-        "stop_loss_pct": null,
-        "expected_days": null,
-        "risk_level": "高",
-        "risk_note": "由系统补充，未经 LLM 分析，需人工核验",
-        "is_supplement": true,
-        "technical_snapshot": {},
-        "extra_warnings": [
-          "技术数据缺失，无法进行交叉验证"
-        ],
-        "effective_risk_level": "高",
-        "position_suggestion": "单只不超过总仓位 5%，或观望不参与",
-        "kline_7d_base64": "",
-        "next_day_close": null
-      },
-      {
-        "stock_name": "联环药业",
-        "stock_code": "600513",
-        "reason": "补充：来自涨停/龙虎榜池，未经 LLM 筛选，仅供参考",
-        "buy_price_range": null,
-        "take_profit_pct": null,
-        "stop_loss_pct": null,
-        "expected_days": null,
-        "risk_level": "高",
-        "risk_note": "由系统补充，未经 LLM 分析，需人工核验",
-        "is_supplement": true,
-        "technical_snapshot": {},
-        "extra_warnings": [
-          "技术数据缺失，无法进行交叉验证"
-        ],
-        "effective_risk_level": "高",
-        "position_suggestion": "单只不超过总仓位 5%，或观望不参与",
-        "kline_7d_base64": "",
-        "next_day_close": null
-      },
-      {
-        "stock_name": "金时科技",
-        "stock_code": "002951",
-        "reason": "补充：来自涨停/龙虎榜池，未经 LLM 筛选，仅供参考",
-        "buy_price_range": null,
-        "take_profit_pct": null,
-        "stop_loss_pct": null,
-        "expected_days": null,
-        "risk_level": "高",
-        "risk_note": "由系统补充，未经 LLM 分析，需人工核验",
-        "is_supplement": true,
-        "technical_snapshot": {},
-        "extra_warnings": [
-          "技术数据缺失，无法进行交叉验证"
-        ],
-        "effective_risk_level": "高",
-        "position_suggestion": "单只不超过总仓位 5%，或观望不参与",
-        "kline_7d_base64": "",
-        "next_day_close": null
-      },
-      {
-        "stock_name": "中远海能",
-        "stock_code": "600026",
-        "reason": "补充：来自涨停/龙虎榜池，未经 LLM 筛选，仅供参考",
-        "buy_price_range": null,
-        "take_profit_pct": null,
-        "stop_loss_pct": null,
-        "expected_days": null,
-        "risk_level": "高",
-        "risk_note": "由系统补充，未经 LLM 分析，需人工核验",
-        "is_supplement": true,
-        "technical_snapshot": {},
-        "extra_warnings": [
-          "技术数据缺失，无法进行交叉验证"
-        ],
-        "effective_risk_level": "高",
-        "position_suggestion": "单只不超过总仓位 5%，或观望不参与",
-        "kline_7d_base64": "",
-        "next_day_close": null
-      }
-    ]
-  },
-  {
     "date": "2026-10-12",
     "stocks": [
       {
@@ -6188,6 +5983,214 @@
       {
         "stock_name": "华控赛格",
         "stock_code": "000068",
+        "reason": "补充：来自涨停/龙虎榜池，未经 LLM 筛选，仅供参考",
+        "buy_price_range": null,
+        "take_profit_pct": null,
+        "stop_loss_pct": null,
+        "expected_days": null,
+        "risk_level": "高",
+        "risk_note": "由系统补充，未经 LLM 分析，需人工核验",
+        "is_supplement": true,
+        "technical_snapshot": {},
+        "extra_warnings": [
+          "技术数据缺失，无法进行交叉验证"
+        ],
+        "effective_risk_level": "高",
+        "position_suggestion": "单只不超过总仓位 5%，或观望不参与",
+        "kline_7d_base64": "",
+        "next_day_close": null
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "stocks": [
+      {
+        "stock_name": "汇源通信",
+        "stock_code": "000586",
+        "reason": "补充：来自涨停/龙虎榜池，未经 LLM 筛选，仅供参考",
+        "buy_price_range": null,
+        "take_profit_pct": null,
+        "stop_loss_pct": null,
+        "expected_days": null,
+        "risk_level": "高",
+        "risk_note": "由系统补充，未经 LLM 分析，需人工核验",
+        "is_supplement": true,
+        "technical_snapshot": {},
+        "extra_warnings": [
+          "技术数据缺失，无法进行交叉验证"
+        ],
+        "effective_risk_level": "高",
+        "position_suggestion": "单只不超过总仓位 5%，或观望不参与",
+        "kline_7d_base64": "",
+        "next_day_close": null
+      },
+      {
+        "stock_name": "千里科技",
+        "stock_code": "601777",
+        "reason": "补充：来自涨停/龙虎榜池，未经 LLM 筛选，仅供参考",
+        "buy_price_range": null,
+        "take_profit_pct": null,
+        "stop_loss_pct": null,
+        "expected_days": null,
+        "risk_level": "高",
+        "risk_note": "由系统补充，未经 LLM 分析，需人工核验",
+        "is_supplement": true,
+        "technical_snapshot": {},
+        "extra_warnings": [
+          "技术数据缺失，无法进行交叉验证"
+        ],
+        "effective_risk_level": "高",
+        "position_suggestion": "单只不超过总仓位 5%，或观望不参与",
+        "kline_7d_base64": "",
+        "consecutive_days": 2,
+        "next_day_close": null
+      },
+      {
+        "stock_name": "首开股份",
+        "stock_code": "600376",
+        "reason": "补充：来自涨停/龙虎榜池，未经 LLM 筛选，仅供参考",
+        "buy_price_range": null,
+        "take_profit_pct": null,
+        "stop_loss_pct": null,
+        "expected_days": null,
+        "risk_level": "高",
+        "risk_note": "由系统补充，未经 LLM 分析，需人工核验",
+        "is_supplement": true,
+        "technical_snapshot": {},
+        "extra_warnings": [
+          "技术数据缺失，无法进行交叉验证"
+        ],
+        "effective_risk_level": "高",
+        "position_suggestion": "单只不超过总仓位 5%，或观望不参与",
+        "kline_7d_base64": "",
+        "consecutive_days": 4,
+        "next_day_close": null
+      },
+      {
+        "stock_name": "电科芯片",
+        "stock_code": "600877",
+        "reason": "补充：来自涨停/龙虎榜池，未经 LLM 筛选，仅供参考",
+        "buy_price_range": null,
+        "take_profit_pct": null,
+        "stop_loss_pct": null,
+        "expected_days": null,
+        "risk_level": "高",
+        "risk_note": "由系统补充，未经 LLM 分析，需人工核验",
+        "is_supplement": true,
+        "technical_snapshot": {},
+        "extra_warnings": [
+          "技术数据缺失，无法进行交叉验证"
+        ],
+        "effective_risk_level": "高",
+        "position_suggestion": "单只不超过总仓位 5%，或观望不参与",
+        "kline_7d_base64": "",
+        "next_day_close": null
+      },
+      {
+        "stock_name": "思特奇",
+        "stock_code": "300608",
+        "reason": "补充：来自涨停/龙虎榜池，未经 LLM 筛选，仅供参考",
+        "buy_price_range": null,
+        "take_profit_pct": null,
+        "stop_loss_pct": null,
+        "expected_days": null,
+        "risk_level": "高",
+        "risk_note": "由系统补充，未经 LLM 分析，需人工核验",
+        "is_supplement": true,
+        "technical_snapshot": {},
+        "extra_warnings": [
+          "技术数据缺失，无法进行交叉验证"
+        ],
+        "effective_risk_level": "高",
+        "position_suggestion": "单只不超过总仓位 5%，或观望不参与",
+        "kline_7d_base64": "",
+        "next_day_close": null
+      },
+      {
+        "stock_name": "国光电器",
+        "stock_code": "002045",
+        "reason": "补充：来自涨停/龙虎榜池，未经 LLM 筛选，仅供参考",
+        "buy_price_range": null,
+        "take_profit_pct": null,
+        "stop_loss_pct": null,
+        "expected_days": null,
+        "risk_level": "高",
+        "risk_note": "由系统补充，未经 LLM 分析，需人工核验",
+        "is_supplement": true,
+        "technical_snapshot": {},
+        "extra_warnings": [
+          "技术数据缺失，无法进行交叉验证"
+        ],
+        "effective_risk_level": "高",
+        "position_suggestion": "单只不超过总仓位 5%，或观望不参与",
+        "kline_7d_base64": "",
+        "consecutive_days": 2,
+        "next_day_close": null
+      },
+      {
+        "stock_name": "秦安股份",
+        "stock_code": "603758",
+        "reason": "补充：来自涨停/龙虎榜池，未经 LLM 筛选，仅供参考",
+        "buy_price_range": null,
+        "take_profit_pct": null,
+        "stop_loss_pct": null,
+        "expected_days": null,
+        "risk_level": "高",
+        "risk_note": "由系统补充，未经 LLM 分析，需人工核验",
+        "is_supplement": true,
+        "technical_snapshot": {},
+        "extra_warnings": [
+          "技术数据缺失，无法进行交叉验证"
+        ],
+        "effective_risk_level": "高",
+        "position_suggestion": "单只不超过总仓位 5%，或观望不参与",
+        "kline_7d_base64": "",
+        "next_day_close": null
+      },
+      {
+        "stock_name": "北特科技",
+        "stock_code": "603009",
+        "reason": "补充：来自涨停/龙虎榜池，未经 LLM 筛选，仅供参考",
+        "buy_price_range": null,
+        "take_profit_pct": null,
+        "stop_loss_pct": null,
+        "expected_days": null,
+        "risk_level": "高",
+        "risk_note": "由系统补充，未经 LLM 分析，需人工核验",
+        "is_supplement": true,
+        "technical_snapshot": {},
+        "extra_warnings": [
+          "技术数据缺失，无法进行交叉验证"
+        ],
+        "effective_risk_level": "高",
+        "position_suggestion": "单只不超过总仓位 5%，或观望不参与",
+        "kline_7d_base64": "",
+        "next_day_close": null
+      },
+      {
+        "stock_name": "惠威科技",
+        "stock_code": "002888",
+        "reason": "补充：来自涨停/龙虎榜池，未经 LLM 筛选，仅供参考",
+        "buy_price_range": null,
+        "take_profit_pct": null,
+        "stop_loss_pct": null,
+        "expected_days": null,
+        "risk_level": "高",
+        "risk_note": "由系统补充，未经 LLM 分析，需人工核验",
+        "is_supplement": true,
+        "technical_snapshot": {},
+        "extra_warnings": [
+          "技术数据缺失，无法进行交叉验证"
+        ],
+        "effective_risk_level": "高",
+        "position_suggestion": "单只不超过总仓位 5%，或观望不参与",
+        "kline_7d_base64": "",
+        "next_day_close": null
+      },
+      {
+        "stock_name": "华菱线缆",
+        "stock_code": "001208",
         "reason": "补充：来自涨停/龙虎榜池，未经 LLM 筛选，仅供参考",
         "buy_price_range": null,
         "take_profit_pct": null,
